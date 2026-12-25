@@ -37,6 +37,7 @@ Windows11以降であればWinGetは標準でインストールされている�
 
 ### ツール
 
+#### main:
 
 ```
 winget install --id Microsoft.PowerShell --source winget
@@ -51,49 +52,10 @@ winget install -e --id astral-sh.uv
 winget install -e --id astral-sh.ty
 winget install -e --id astral-sh.ruff
 
-uv tool install xefm
-
-winget install -e --id OliverSchwendener.ueli
-winget install Martchus.syncthingtray
-
-winget install -e --id nathancorvussolis.corvusskk
-
-winget install -e --id SumatraPDF.SumatraPDF
-
 winget install -e --id voidtools.Everything
 winget install -e --id voidtools.Everything.Cli
-
-winget install -e --id 7zip.7zip
-winget install -e --id SmoothCSV.SmoothCSV
-winget install -e --id XnSoft.XnView.Classic
-winget install -e --id vim.vim
-winget install -e --id NickeManarin.ScreenToGif
-winget install -e --id pnpm.pnpm
-winget install -e --id dotPDN.PaintDotNet
-winget install -e --id Nushell.Nushell
-winget install -e --id ImageMagick.ImageMagick.Q16
-winget install -e --id gerardog.gsudo
-winget install -e --id JesseDuffield.lazygit
-winget install -e --id Obsidian.Obsidian
-winget install -e --id Microsoft.VisualStudioCode
-winget install -e --id ajeetdsouza.zoxide
-winget install -e --id Microsoft.PowerToys
-winget install -e --id chrisant996.Clink
-winget install -e --id DenoLand.Deno
-winget install -e --id TrueHumanDesign.Diffinity
-winget install -e --id junegunn.fzf
-winget install -e --id sharkdp.bat
-winget install -e --id SaeraSoft.CaesiumImageCompressor
-winget install -e --id Terrastruct.D2
-winget install -e --id Gyan.FFmpeg
-winget install -e --id GoLang.Go
-winget install -e --id ksnip.ksnip
-winget install -e --id jftuga.less
-winget install -e --id OpenJS.NodeJS
-
 ```
 
-#### 各ツールの設定
 
 ■ git
 
@@ -106,22 +68,84 @@ git config --global init.defaultBranch main
 ```
 
 
-■ [syncthing](./apps/syncthing.md)
-
 ■ ghq
 
 ```
 git config --global ghq.user AWtnb
 ```
 
+
+#### development:
+
+```
+uv tool install xefm
+uv tool update-shell
+```
+
+```
+winget install -e --id Microsoft.VisualStudioCode
+winget install -e --id 7zip.7zip
+winget install -e --id SmoothCSV.SmoothCSV
+winget install -e --id XnSoft.XnView.Classic
+winget install -e --id NickeManarin.ScreenToGif
+winget install -e --id pnpm.pnpm
+winget install -e --id dotPDN.PaintDotNet
+winget install -e --id Nushell.Nushell
+winget install -e --id ImageMagick.ImageMagick.Q16
+winget install -e --id gerardog.gsudo
+winget install -e --id JesseDuffield.lazygit
+winget install -e --id ajeetdsouza.zoxide
+winget install -e --id chrisant996.Clink
+winget install -e --id DenoLand.Deno
+winget install -e --id junegunn.fzf
+winget install -e --id sharkdp.bat
+winget install -e --id Terrastruct.D2
+winget install -e --id GoLang.Go
+winget install -e --id jftuga.less
+winget install -e --id OpenJS.NodeJS
+```
+
+#### optional:
+
+```
+winget install -e --id nathancorvussolis.corvusskk
+
+winget install -e --id OliverSchwendener.ueli
+
+winget install -e --id SumatraPDF.SumatraPDF
+
+winget install -e --id Obsidian.Obsidian
+
+winget install -e --id Microsoft.PowerToys
+
+winget install -e --id TrueHumanDesign.Diffinity
+
+winget install -e --id SaeraSoft.CaesiumImageCompressor
+
+winget install -e --id Martchus.syncthingtray
+
+winget install -e --id Gyan.FFmpeg
+
+winget install -e --id ksnip.ksnip
+```
+
+
+
+vim だけは scoop でインストール（winget だとパスが通らない）
+
+```PowerShell
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+scoop install vim
+```
+
+
+#### 各ツールの設定
+
+
+■ [syncthing](./apps/syncthing.md)
+
+
 ■ [CorvusSKK](./apps/corvusskk.md)
-
-
-■ SumatraPDF
-
-```
-ghq get https://github.com/AWtnb/SumatraPDF-setting
-```
 
 
 ■ Everything
@@ -133,15 +157,4 @@ ghq get https://github.com/AWtnb/SumatraPDF-setting
 
 設定ファイルの場所は `%USERPROFILE%\Documents\PowerToys\Backup`
 
-■ Mery
-
-```
-ghq get https://github.com/AWtnb/mery-macros
-```
-
-■ KeyHac
-
-```
-ghq get https://github.com/AWtnb/keyhac-config
-```
 
