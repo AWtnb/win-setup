@@ -103,6 +103,7 @@ winget install -e --id Terrastruct.D2
 winget install -e --id GoLang.Go
 winget install -e --id jftuga.less
 winget install -e --id OpenJS.NodeJS
+winget install -e --id vim.vim --custom "/addpath=1"
 ```
 
 #### optional:
@@ -127,15 +128,6 @@ winget install -e --id Martchus.syncthingtray
 winget install -e --id Gyan.FFmpeg
 
 winget install -e --id ksnip.ksnip
-```
-
-
-
-vim だけは scoop でインストール（winget だとパスが通らない）
-
-```PowerShell
-Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
-scoop install vim
 ```
 
 
