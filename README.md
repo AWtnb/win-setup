@@ -19,129 +19,149 @@
 Windows11以降であればWinGetは標準でインストールされているはず。
 もし未インストールであれば [Microsoft Store](https://apps.microsoft.com/detail/9nblggh4nns1) からインストールしておく。
 
-### Chrome
+### ブラウザ等
 
-[プロファイル設定](./apps/chrome.md)
+- [Chrome](https://www.google.com/chrome/)
+    - [プロファイル設定](./apps/chrome.md)
+- [Firefox](https://www.firefox.com/ja/)
+    - [`about:config`などを設定](./apps/firefox.md)
+- [Dropbox](https://www.dropbox.com/home)
+- [ThunderBird](https://www.thunderbird.net/ja/)
+    - [Thunderbird のデータを新しいコンピューターに移動する | Thunderbird ヘルプ](https://support.mozilla.org/ja/kb/moving-thunderbird-data-to-a-new-computer?redirectslug=moving-thunderbird-data-new-computer&redirectlocale=ja)
+    - [アドオン設定](./apps/thunderbird.md)
 
-### Firefox
 
-[`about:config`などを設定](./apps/firefox.md)
+### ツール
 
+#### ■ [xefm](https://github.com/crftwr/xefm/)
 
-### [Dropbox](https://www.dropbox.com/home)
+[Microsoft store](https://apps.microsoft.com/detail/9PK2X44W810V?hl=neutral&gl=JP&ocid=pdpshare)
 
-### PowerShell
-
-`winget install --id Microsoft.PowerShell --source winget` （[公式](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5)）
-
-■ scoop インストール
-
-```PowerShell
-Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+```
+uv tool install xefm
 ```
 
-■ git
+
+#### ■ PowerShell
+
+https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5
+
+```
+winget install --id Microsoft.PowerShell --source winget
+```
+
+
+#### ■ git
 
 https://github.com/settings/emails で `@users.noreply.github.com` のメールを確認して設定する。
 
 ```
-scoop install git
+winget install -e --id Git.Git
 git config --global user.name AWtnb
 git config --global user.email （メールアドレス）
 git config --global init.defaultBranch main
 ```
 
-■ ghq
+#### ■ gh
 
 ```
-scoop install ghq
-```
-
-```
-scoop install gh
+winget install -e --id GitHub.cli
 gh extension install kawarimidoll/gh-q
+```
+
+#### ■ ghq
+
+```
+winget install -e --id x-motemen.ghq
 git config --global ghq.user AWtnb
 ```
 
 
-■ bucket 追加
+#### ■ uv / ty / ruff
 
 ```
+winget install -e --id astral-sh.uv
+winget install -e --id astral-sh.ty
+winget install -e --id astral-sh.ruff
+```
+
+
+#### ■ [Martchus/syncthingtray](https://github.com/Martchus/syncthingtray)
+
+
+```
+winget install Martchus.syncthingtray
+```
+
+- [設定](./apps/syncthing.md)
+
+
+#### ■ [CorvusSKK](https://nathancorvussolis.github.io/)
+
+
+```
+winget install -h corvusskk -s winget
+```
+
+- [設定](./apps/corvusskk.md)
+
+
+#### ■ [SumatraPDF](https://www.sumatrapdfreader.org/download-free-pdf-viewer)
+
+```
+winget install -e --id SumatraPDF.SumatraPDF
+```
+
+- [設定](https://github.com/AWtnb/SumatraPDF-setting)
+
+
+#### ■ [Everything](https://www.voidtools.com/downloads/)
+
+```
+winget install -e --id voidtools.Everything
+winget install -e --id voidtools.Everything.Cli
+```
+
+- 設定ファイルの場所は `AppData\Roaming\Everything\Everything.ini`
+
+
+#### ■ Obsidian
+
+```
+winget install -e --id Obsidian.Obsidian
+```
+
+#### ■ PowerToys
+
+```
+winget install -e --id Microsoft.PowerToys
+```
+
+- 設定ファイルの場所は `%USERPROFILE%\Documents\PowerToys\Backup`
+
+
+
+### その他
+
+#### ■ scoop
+
+```PowerShell
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 scoop bucket add extras
 ```
 
-■ https://github.com/AWtnb/PowerShell
+#### ■ [Mery](https://www.haijin-boys.com/)
 
-```
-ghq get https://github.com/AWtnb/PowerShell.git
-```
+[設定](https://github.com/AWtnb/mery-macros) `ghq get https://github.com/AWtnb/mery-macros`
 
-### [CorvusSKK](https://nathancorvussolis.github.io/)
 
-1. [公式](https://nathancorvussolis.github.io/) に従って `winget install -h corvusskk -s winget`
-1. `ghq get https://github.com/AWtnb/CorvusSKK.git`
-1. [設定](./apps/corvusskk.md)
+#### ■ [keyhac](https://github.com/crftwr/keyhac/)
 
-### [Mery](https://www.haijin-boys.com/)
+[Microsoft store](https://apps.microsoft.com/detail/9P8H1PG6PRHH?hl=neutral&gl=JP&ocid=pdpshare)
 
-```
-ghq get https://github.com/AWtnb/mery-macros.git
-```
+- [設定](https://github.com/AWtnb/keyhac-config) `ghq get https://github.com/AWtnb/keyhac-config`
 
-### Syncthing ([github.com/Martchus/syncthingtray](https://github.com/Martchus/syncthingtray))
 
-```
-scoop install syncthingtray
-```
 
-[設定](./apps/syncthing.md)
 
-### [keyhac](https://github.com/crftwr/keyhac/)
 
-Microsoft store からインストール。
-
-```
-ghq get https://github.com/AWtnb/keyhac-config.git
-```
-
-### [xefm](https://github.com/crftwr/xefm/)
-
-Microsoft store からインストール。
-
-```
-ghq get https://github.com/AWtnb/xefm-config.git
-```
-
-### cfiler
-
-```
-ghq get https://github.com/AWtnb/cfiler.git
-```
-
-### [SumatraPDF](https://www.sumatrapdfreader.org/download-free-pdf-viewer)
-
-1. インストール画面では「すべてのユーザーに対してインストール」選択する
-1. https://github.com/AWtnb/SumatraPDF-setting
-
-### [ThunderBird](https://www.thunderbird.net/ja/)
-
-- [Thunderbird のデータを新しいコンピューターに移動する | Thunderbird ヘルプ](https://support.mozilla.org/ja/kb/moving-thunderbird-data-to-a-new-computer?redirectslug=moving-thunderbird-data-new-computer&redirectlocale=ja)
-- [アドオン設定](./apps/thunderbird.md)
-
-### [Everything](https://www.voidtools.com/downloads/)
-
-- 設定は `AppData\Roaming\Everything\Everything.ini`
-
-### Obsidian
-
-```
-scoop install obsidian
-```
-
-### PowerToys
-
-```
-scoop install powertoys
-```
-
-- 設定は `%USERPROFILE%\Documents\PowerToys\Backup`
