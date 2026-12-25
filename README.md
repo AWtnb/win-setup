@@ -73,8 +73,10 @@ winget install -e --id dotPDN.PaintDotNet
 winget install -e --id Nushell.Nushell
 winget install -e --id ImageMagick.ImageMagick.Q16
 winget install -e --id gerardog.gsudo
-
+winget install -e --id JesseDuffield.lazygit
 winget install -e --id Obsidian.Obsidian
+winget install -e --id Microsoft.VisualStudioCode
+winget install -e --id ajeetdsouza.zoxide
 winget install -e --id Microsoft.PowerToys
 winget install -e --id chrisant996.Clink
 winget install -e --id DenoLand.Deno
