@@ -143,25 +143,3 @@ ghq get https://github.com/AWtnb/mery-macros
 ghq get https://github.com/AWtnb/keyhac-config
 ```
 
-
-
-
-### その他
-
-#### ■ scoop
-
-```PowerShell
-Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
-scoop bucket add extras
-```
-
-
-
-
-
-
-
-
-
-
-
