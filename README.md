@@ -29,123 +29,120 @@ Windows11以降であればWinGetは標準でインストールされている�
 - [ThunderBird](https://www.thunderbird.net/ja/)
     - [Thunderbird のデータを新しいコンピューターに移動する | Thunderbird ヘルプ](https://support.mozilla.org/ja/kb/moving-thunderbird-data-to-a-new-computer?redirectslug=moving-thunderbird-data-new-computer&redirectlocale=ja)
     - [アドオン設定](./apps/thunderbird.md)
-
+-  [Mery](https://www.haijin-boys.com/)
+- [keyhac](https://github.com/crftwr/keyhac/)
+    - [Microsoft store](https://apps.microsoft.com/detail/9P8H1PG6PRHH?hl=neutral&gl=JP&ocid=pdpshare)
+-  [xefm](https://github.com/crftwr/xefm/)
+    - [Microsoft store](https://apps.microsoft.com/detail/9PK2X44W810V?hl=neutral&gl=JP&ocid=pdpshare)
 
 ### ツール
 
-#### ■ [xefm](https://github.com/crftwr/xefm/)
-
-[Microsoft store](https://apps.microsoft.com/detail/9PK2X44W810V?hl=neutral&gl=JP&ocid=pdpshare)
-
-```
-uv tool install xefm
-```
-
-
-#### ■ PowerShell
-
-https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5
 
 ```
 winget install --id Microsoft.PowerShell --source winget
-```
-
-
-#### ■ git
-
-https://github.com/settings/emails で `@users.noreply.github.com` のメールを確認して設定する。
-
-```
 winget install -e --id Git.Git
+
+winget install -e --id GitHub.cli
+gh extension install kawarimidoll/gh-q
+
+winget install -e --id x-motemen.ghq
+
+winget install -e --id astral-sh.uv
+winget install -e --id astral-sh.ty
+winget install -e --id astral-sh.ruff
+
+uv tool install xefm
+
+winget install -e --id OliverSchwendener.ueli
+winget install Martchus.syncthingtray
+
+winget install -e --id nathancorvussolis.corvusskk
+
+winget install -e --id SumatraPDF.SumatraPDF
+
+winget install -e --id voidtools.Everything
+winget install -e --id voidtools.Everything.Cli
+
+winget install -e --id 7zip.7zip
+winget install -e --id SmoothCSV.SmoothCSV
+winget install -e --id XnSoft.XnView.Classic
+winget install -e --id vim.vim
+winget install -e --id NickeManarin.ScreenToGif
+winget install -e --id pnpm.pnpm
+winget install -e --id dotPDN.PaintDotNet
+winget install -e --id Nushell.Nushell
+winget install -e --id ImageMagick.ImageMagick.Q16
+winget install -e --id gerardog.gsudo
+
+winget install -e --id Obsidian.Obsidian
+winget install -e --id Microsoft.PowerToys
+winget install -e --id chrisant996.Clink
+winget install -e --id DenoLand.Deno
+winget install -e --id TrueHumanDesign.Diffinity
+winget install -e --id junegunn.fzf
+winget install -e --id sharkdp.bat
+winget install -e --id SaeraSoft.CaesiumImageCompressor
+winget install -e --id Terrastruct.D2
+winget install -e --id Gyan.FFmpeg
+winget install -e --id GoLang.Go
+winget install -e --id ksnip.ksnip
+winget install -e --id jftuga.less
+winget install -e --id OpenJS.NodeJS
+
+```
+
+#### 各ツールの設定
+
+■ git
+
+- https://github.com/settings/emails で `@users.noreply.github.com` のメールを確認して設定する。
+
+```
 git config --global user.name AWtnb
 git config --global user.email （メールアドレス）
 git config --global init.defaultBranch main
 ```
 
-#### ■ gh
+
+■ [syncthing](./apps/syncthing.md)
+
+■ ghq
 
 ```
-winget install -e --id GitHub.cli
-gh extension install kawarimidoll/gh-q
-```
-
-#### ■ ghq
-
-```
-winget install -e --id x-motemen.ghq
 git config --global ghq.user AWtnb
 ```
 
-
-#### ■ uv / ty / ruff
-
-```
-winget install -e --id astral-sh.uv
-winget install -e --id astral-sh.ty
-winget install -e --id astral-sh.ruff
-```
+■ [CorvusSKK](./apps/corvusskk.md)
 
 
-#### ■ ueli
+■ SumatraPDF
 
 ```
-winget install -e --id OliverSchwendener.ueli
+ghq get https://github.com/AWtnb/SumatraPDF-setting
 ```
 
 
+■ Everything
 
-#### ■ [Martchus/syncthingtray](https://github.com/Martchus/syncthingtray)
-
-
-```
-winget install Martchus.syncthingtray
-```
-
-- [設定](./apps/syncthing.md)
+設定ファイルの場所は `AppData\Roaming\Everything\Everything.ini`
 
 
-#### ■ [CorvusSKK](https://nathancorvussolis.github.io/)
+■ PowerToys
 
+設定ファイルの場所は `%USERPROFILE%\Documents\PowerToys\Backup`
+
+■ Mery
 
 ```
-winget install -h corvusskk -s winget
+ghq get https://github.com/AWtnb/mery-macros
 ```
 
-- [設定](./apps/corvusskk.md)
-
-
-#### ■ [SumatraPDF](https://www.sumatrapdfreader.org/download-free-pdf-viewer)
+■ KeyHac
 
 ```
-winget install -e --id SumatraPDF.SumatraPDF
+ghq get https://github.com/AWtnb/keyhac-config
 ```
 
-- [設定](https://github.com/AWtnb/SumatraPDF-setting)
-
-
-#### ■ [Everything](https://www.voidtools.com/downloads/)
-
-```
-winget install -e --id voidtools.Everything
-winget install -e --id voidtools.Everything.Cli
-```
-
-- 設定ファイルの場所は `AppData\Roaming\Everything\Everything.ini`
-
-
-#### ■ Obsidian
-
-```
-winget install -e --id Obsidian.Obsidian
-```
-
-#### ■ PowerToys
-
-```
-winget install -e --id Microsoft.PowerToys
-```
-
-- 設定ファイルの場所は `%USERPROFILE%\Documents\PowerToys\Backup`
 
 
 
@@ -158,16 +155,11 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 scoop bucket add extras
 ```
 
-#### ■ [Mery](https://www.haijin-boys.com/)
-
-[設定](https://github.com/AWtnb/mery-macros) `ghq get https://github.com/AWtnb/mery-macros`
 
 
-#### ■ [keyhac](https://github.com/crftwr/keyhac/)
 
-[Microsoft store](https://apps.microsoft.com/detail/9P8H1PG6PRHH?hl=neutral&gl=JP&ocid=pdpshare)
 
-- [設定](https://github.com/AWtnb/keyhac-config) `ghq get https://github.com/AWtnb/keyhac-config`
+
 
 
 
