@@ -86,6 +86,14 @@ winget install -e --id astral-sh.ruff
 ```
 
 
+#### ■ ueli
+
+```
+winget install -e --id OliverSchwendener.ueli
+```
+
+
+
 #### ■ [Martchus/syncthingtray](https://github.com/Martchus/syncthingtray)
 
 
