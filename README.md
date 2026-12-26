@@ -37,6 +37,14 @@ Windows11以降であればWinGetは標準でインストールされている�
 
 ### ツール
 
+[shanselman/winget-tui](https://github.com/shanselman/winget-tui)
+
+```
+winget install Hanselman.WingetTUI
+```
+
+
+
 #### main:
 
 ```
